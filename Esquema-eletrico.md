@@ -1,0 +1,1 @@
+![](https://github.com/AndrasFleury/cubo-do-conhecimento/blob/main/Esquema-do-circuito.jpg)
